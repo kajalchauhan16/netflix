@@ -25,8 +25,8 @@ const Header = () => {
     <select className='ring ring-gray-400 text-white bg-gray-900 cursor-pointer md:px-5 md:py-2 px-3 py-1 '>
        <option value="hindi">English</option>
       <option value="hindi">Hindi</option>
-      <option value="french">French</option>
-      
+   
+
     </select>
 
 
